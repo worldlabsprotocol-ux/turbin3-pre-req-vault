@@ -57,3 +57,17 @@ Tests ran **once** against the deployed vault (`--skip-deploy`). Registration oc
 | Close | `2itXiEQstCmaGa7G3viDkuu4zXeoqtRhTJDP8bZ5NYdreZRidRyLWmAnxC7ukbYzBhq7C6aGzN7rUVowL3Y12zRA` |
 
 Registration account: `6cAp3qGX91HWE1LMyfmFP9KAU8J2eFCX6N9Cdp98dWv5` (owner: registration program; GitHub field: `worldlabsprotocol-ux`).
+
+---
+
+## Security considerations
+
+| Control | How it is enforced |
+|---------|-------------------|
+| Authorization | `user: Signer` on every instruction; VaultState PDA seeds include `user.key()` |
+| Vault lamport moves | Outbound transfers use `invoke_signed` with seeds `["vault", vault_state, bump]` stored at initialize |
+| Registration PDA integrity | `application_account` constrained with `seeds = ["prereqs", user]` and `seeds::program = application_program` |
+| No spoofed registration program | `application_program: Program<'info, registration::program::Q3PreReqsRs>` typed against the IDL |
+| Secret hygiene | Deploy keypairs and `~/.config/solana/id.json` are gitignored; never paste seed phrases into docs |
+| Network boundary | `Anchor.toml` `cluster = "devnet"`; submission targets **devnet only** (never mainnet) |
+| Reproducible demos | After first successful registration, use `scripts/verify-devnet-evidence.mjs` (read-only) instead of re-running Phase 3 withdraw |

@@ -1,0 +1,36 @@
+════════════════════════════════════════════════════════════
+ Turbin3 pre-req-vault — DEVNET EVIDENCE VERIFICATION
+ Read-only · no new transactions · no re-registration
+════════════════════════════════════════════════════════════
+RPC: https://api.devnet.solana.com
+Time: 2026-12-09T22:39:50.452Z
+
+1) Program account
+  ✓ PASS  Program DrkFYttwjh819w1t5jfKvv4AwE3aasNuikpGmsMjGbPP
+         owner=BPFLoaderUpgradeab1e11111111111111111111111
+         lamports=833120
+
+2) Phase 3 transactions (4/4)
+  ✓ PASS  Initialize vault  slot=512920534
+         sig=5cQadHMX6WuYnhCjeD6t…
+  ✓ PASS  Deposit 1 SOL  slot=512920539
+         sig=5h5KX85ELP3EMAETPXN8…
+  ✓ PASS  Withdraw 0.5 SOL + registration CPI  slot=512920541
+         sig=438pmVMPVd9vL1cLP7Hp…
+  ✓ PASS  Close vault  slot=512920544
+         sig=2itXiEQstCmaGa7G3viD…
+
+3) Registration CPI evidence (withdraw tx)
+  ✓ PASS  Withdraw logs include registration::initialize CPI
+
+4) Registration PDA
+  ✓ PASS  Registration PDA 6cAp3qGX91HWE1LMyfmFP9KAU8J2eFCX6N9Cdp98dWv5
+         owner=TRBZyQHB3m68FGeVsqTK39Wm4xejadjVhP5MAZaKWDM
+         dataLen=72
+         github=worldlabsprotocol-ux (cohort constant)
+
+════════════════════════════════════════════════════════════
+ RESULT: 4/4 DEVNET EVIDENCE CHECKS PASSED
+ Program ID: DrkFYttwjh819w1t5jfKvv4AwE3aasNuikpGmsMjGbPP
+ Cluster:    Solana Devnet
+════════════════════════════════════════════════════════════
