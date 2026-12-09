@@ -20,7 +20,7 @@ Status legend: **DONE** = verified locally with evidence · **PUSH** = present l
 | 3 | Devnet Program ID documented in README | **DONE** | README “Deployed Program ID” table |
 | 4 | Screenshot of evidence checks embedded in README | **DONE** | `docs/devnet-tests-screenshot.png` (verifier output; README labels it as read-only checks) |
 | 5 | Program specifications + architecture diagrams | **DONE** | README specs + PDA tables; `docs/architecture.md`; `docs/architecture-diagram.png` |
-| 6 | GitHub repository ready for submission | **PUSH** | Local artifacts ready; uncommitted files must be committed + pushed (see below) |
+| 6 | GitHub repository ready for submission | **DONE** | Pushed commit `b61d87b3657f18ff25c20d5b558d7d9469105702` to `origin/main`; required paths verified via GitHub API |
 | 7 | Live demo under 5 minutes | **DONE** (materials) | `docs/Demo_Day_Solana_Capstone.pptx` (5 slides) + `docs/DEMO_DAY_SCRIPT.md` (~4 min). **YOU** rehearse live. |
 | 8 | Individual contribution reflection (Google Doc or PDF) | **DONE** (draft) | `docs/INDIVIDUAL_REFLECTION.md` — **YOU** export to Google Doc/PDF and submit in the form required |
 
@@ -61,18 +61,18 @@ git push origin main
 
 | Check | Status |
 |-------|--------|
-| Local working tree includes new artifacts | Present (commit pending until you approve) |
-| Pushed to `origin/main` | **Blocked until you authorize commit + push** |
+| Local working tree includes new artifacts | Committed |
+| Pushed to `origin/main` | **DONE** — `a011dd0..b61d87b` (no force-push) |
 | Public repo URL reachable | https://github.com/worldlabsprotocol-ux/turbin3-pre-req-vault |
+| Commit SHA | `b61d87b3657f18ff25c20d5b558d7d9469105702` |
 
 ---
 
 ## Explicitly blocked / founder-owned
 
-1. **Git commit + push** of the new docs/screenshot/verifier — requires your approval (shared remote).  
-2. **Portal / LMS upload** to the cohort submission form (GitHub URL, reflection Doc/PDF, any extra fields).  
+1. **Portal / LMS upload** — submit the GitHub URL (and any other form fields) to the cohort portal.  
+2. **Reflection format** — convert `docs/INDIVIDUAL_REFLECTION.md` to Google Doc or PDF if required, then submit.  
 3. **Demo Day live delivery** — rehearse the 4-minute script; keep Explorer withdraw tx open; do **not** re-run Phase 3 withdraw.  
-4. **Reflection format** — convert `INDIVIDUAL_REFLECTION.md` to Google Doc or PDF if the form requires that format.
 
 ---
 
@@ -87,7 +87,6 @@ git push origin main
 
 ## Final readiness statement
 
-**Engineering + evidence artifacts:** complete locally; Phase 3 txs on-chain; read-only verifier 4/4.  
-**Submission package:** complete once the new files are **committed, pushed, and confirmed on GitHub**, the reflection is exported if required, and you submit the portal form.  
-**Do not claim “submitted” until GitHub push and portal upload are confirmed.**  
+**Engineering + evidence artifacts:** on GitHub `main` at `b61d87b…`; Phase 3 txs on-chain; read-only verifier 4/4.  
+**Cohort submission:** GitHub package is published. Remaining founder steps are portal URL submit, reflection Doc/PDF if required, and Demo Day.  
 **Do not equate** the read-only verifier with a fresh full Mocha/`anchor test` run.
